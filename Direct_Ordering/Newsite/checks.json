@@ -1,0 +1,31 @@
+{
+  "eligible": 13437,
+  "distinct_histories": 13437,
+  "distinct_windows": 13437,
+  "groups": 39,
+  "by_scenario": [
+    7937,
+    5500
+  ],
+  "scenario": "434ed5b8ab23a9c4cd87f058a1cf7e510ad72ec8b064458b2dce6741ab4f7245",
+  "groups_by_scenario": [
+    15,
+    24
+  ],
+  "min_cluster": 29,
+  "max_cluster": 827,
+  "short_tracks": 2470,
+  "original_positions": 9033523,
+  "fits": [
+    "eth",
+    "hotel",
+    "univ",
+    "zara1",
+    "zara2"
+  ],
+  "n_forecasts": 67185,
+  "max_history_transform_abs_m": 1.7763568394002505e-15,
+  "max_target_transform_abs_m": 2.3824367367808463e-07,
+  "unchanged_predictions": true,
+  "same_roster": true
+}

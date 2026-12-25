@@ -1,0 +1,25 @@
+{
+ "sha": "6616298f09795f49a40b0b9629d3be5f86824fbad08e868b8f27babb5c59999f",
+ "n": 4518,
+ "count": 18,
+ "orders": {
+  "HYPER_FPS": "f6f487d98417ba033e302b80da0a26a08e74b2ba89fab0926f793c952e75d6bd",
+  "Score": "befa5578e957940f3af52270be946726a7b598c71c5a17fe63732c3932d4302d",
+  "MTR_NMS": "691bdbd51711866b8fca5cb6dd466844df1b8a4bc742caf1d8bb8db8f71e82f1",
+  "Proposed": "bcc99fefe33db92c6d4c30bf575b4e38f9b9f3c5adc5ebf41b2ed044369bbd2b",
+  "Previous": "0b860be7ddad9789a7dbefd85f26102a4ce93bde763513dde1578ee5b67a0f31",
+  "PairRelaxed": "417411f0bf6d3a339645dd2d43dc9550ad74f982f1dd86895211afaa658d8079",
+  "plainsym.free.17": "2e482634b32dc77b62dba77862fe30ab79ff8fb8e83d2ddd538c5e1655cc9fb7",
+  "strongsym.free.17": "2a049a3c62e7dce939bac2b6966b8c3176656ca90f80b0d9dd8de7543c790e30",
+  "nllsym.free.17": "d7d7ca5d009284902f5479f9adcbad5f3ff538e87ade94ad070f6e91c0e19ebd",
+  "box100sym.free.17": "fe69f7aa7d491a4164ce15c1765d00e741d3569d7886d6b06bb54b179c156cae",
+  "plainsym.free.31": "4817a2d815c71a2a8b01f260aa6afda7e93ccdf9beea89b808e0486b9cead96c",
+  "strongsym.free.31": "5437cd80f52f2763268ce175ec50bd7ff56ea2b82704766f4539a60edc93dab4",
+  "nllsym.free.31": "41bad731c0c73ab4c2c38a9ee2ce484666fb67484ad0147f8b5cf2d31b88ca77",
+  "box100sym.free.31": "6edf8e0385c791e198ae9d9cedfc6c04647d670ebfa58857167e96f9a115ed22",
+  "plainsym.free.43": "18f00574acdf5e6672d7638a35d007f0a134211bbeff671943c2eda9fcf4d9cf",
+  "strongsym.free.43": "673c2c8b89185fa8c37cd519a756a601c09fcef3453fc68b9b6fa81d9006d020",
+  "nllsym.free.43": "cefd74bd4a8809b2d94e93141c0a32598ee9f2e0d9f633f2b51fab8cdd5a6322",
+  "box100sym.free.43": "5bf9bca1a7d95ac29a8bc9f48b0401352bdee363c87e5a526559a95ec6eff237"
+ }
+}

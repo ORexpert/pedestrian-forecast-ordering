@@ -1,0 +1,44 @@
+[
+ {
+  "dataset": "Fresh",
+  "fold": "hotel",
+  "seed": 17,
+  "n": 4518,
+  "differences": 0
+ },
+ {
+  "dataset": "Fresh",
+  "fold": "hotel",
+  "seed": 31,
+  "n": 4518,
+  "differences": 0
+ },
+ {
+  "dataset": "Fresh",
+  "fold": "hotel",
+  "seed": 43,
+  "n": 4518,
+  "differences": 0
+ },
+ {
+  "dataset": "Fresh",
+  "fold": "zara1",
+  "seed": 17,
+  "n": 4518,
+  "differences": 0
+ },
+ {
+  "dataset": "Fresh",
+  "fold": "zara1",
+  "seed": 31,
+  "n": 4518,
+  "differences": 0
+ },
+ {
+  "dataset": "Fresh",
+  "fold": "zara1",
+  "seed": 43,
+  "n": 4518,
+  "differences": 0
+ }
+]

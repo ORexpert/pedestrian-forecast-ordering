@@ -1,0 +1,65 @@
+[
+ {
+  "dataset": "Newsite",
+  "fold": "eth",
+  "seed": 17,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "eth",
+  "seed": 31,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "eth",
+  "seed": 43,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "univ",
+  "seed": 17,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "univ",
+  "seed": 31,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "univ",
+  "seed": 43,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara2",
+  "seed": 17,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara2",
+  "seed": 31,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara2",
+  "seed": 43,
+  "n": 13437,
+  "differences": 0
+ }
+]

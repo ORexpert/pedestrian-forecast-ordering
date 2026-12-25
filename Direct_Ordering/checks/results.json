@@ -1,0 +1,171 @@
+{
+  "seed": 981241,
+  "search_sha256": "c223c43681f9817c42b8c44aba5c523ccaafcc92dbedbd349e8043d320d95cc2",
+  "checker_sha256": "0d3d440f72c4b44b1af39ec6f88cbb02a5e83eb6f3a5cc8110fe2006dd9df788",
+  "hardware": "NVIDIA B200",
+  "torch": "2.9.1+cu130",
+  "triton": "3.5.1",
+  "numpy": "1.26.4",
+  "loss_table_rows": 66559,
+  "order_scenario_evaluations": 5501312,
+  "search_output_rows": 378,
+  "event_mismatches": 0,
+  "terminal_mismatches": 0,
+  "search_permutation_mismatches": 0,
+  "max_abs_error": [
+    1.5172311873534738e-07,
+    0.0,
+    0.0,
+    1.043081283569336e-07
+  ],
+  "common_inequalities_checked": 112,
+  "common_strict_improvements": 18,
+  "scenario_counts": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "cost_max_abs_error": [
+    0.0,
+    4.76837158203125e-07
+  ],
+  "threshold_cases_event_terminal": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "exhaustive_positions_zero_based": [
+    0,
+    4,
+    5,
+    8,
+    12,
+    16,
+    19
+  ],
+  "exhaustive_orders_per_case": 5040,
+  "exhaustive_cases": 2,
+  "search_cases": [
+    {
+      "mode": "all",
+      "rounds": 6,
+      "batch": 3,
+      "scenarios": 64,
+      "all_tied": false,
+      "neighborhood_size": 181
+    },
+    {
+      "mode": "all",
+      "rounds": 3,
+      "batch": 3,
+      "scenarios": 128,
+      "all_tied": false,
+      "neighborhood_size": 181
+    },
+    {
+      "mode": "all",
+      "rounds": 1,
+      "batch": 1,
+      "scenarios": 64,
+      "all_tied": true,
+      "neighborhood_size": 181
+    },
+    {
+      "mode": "tail",
+      "rounds": 6,
+      "batch": 3,
+      "scenarios": 64,
+      "all_tied": false,
+      "neighborhood_size": 106
+    },
+    {
+      "mode": "tail",
+      "rounds": 3,
+      "batch": 3,
+      "scenarios": 128,
+      "all_tied": false,
+      "neighborhood_size": 106
+    },
+    {
+      "mode": "tail",
+      "rounds": 1,
+      "batch": 1,
+      "scenarios": 64,
+      "all_tied": true,
+      "neighborhood_size": 106
+    }
+  ],
+  "search_settings": [
+    [
+      "off",
+      0,
+      0,
+      0
+    ],
+    [
+      "low",
+      0.25,
+      0,
+      0
+    ],
+    [
+      "mid",
+      1,
+      0,
+      0
+    ],
+    [
+      "high",
+      4,
+      0,
+      0
+    ],
+    [
+      "higher",
+      16,
+      0,
+      0
+    ],
+    [
+      "terminal",
+      0,
+      4,
+      0
+    ],
+    [
+      "peak",
+      0,
+      0,
+      16
+    ]
+  ],
+  "passed": true
+}

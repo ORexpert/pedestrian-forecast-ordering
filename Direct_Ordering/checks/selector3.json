@@ -1,0 +1,44 @@
+[
+ {
+  "dataset": "Newsite",
+  "fold": "hotel",
+  "seed": 17,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "hotel",
+  "seed": 31,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "hotel",
+  "seed": 43,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara1",
+  "seed": 17,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara1",
+  "seed": 31,
+  "n": 13437,
+  "differences": 0
+ },
+ {
+  "dataset": "Newsite",
+  "fold": "zara1",
+  "seed": 43,
+  "n": 13437,
+  "differences": 0
+ }
+]

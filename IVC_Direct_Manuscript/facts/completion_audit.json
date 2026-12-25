@@ -1,0 +1,11 @@
+{
+  "exhaustive": {
+    "all_orders_with_repeated_prefix_sizes": 1266584,
+    "sets": 1976,
+    "max_abs_err": 2.220446049250313e-16
+  },
+  "max_abs_err_real": 8.881784197001252e-16,
+  "values": 1795500,
+  "group_rates_checked": 1800,
+  "max_abs_err_pp_grouped": 1.2434497875801753e-14
+}

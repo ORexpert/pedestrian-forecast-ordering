@@ -1,0 +1,116 @@
+{
+  "repeated_on_later_fresh_days": {
+    "zip_files": 0,
+    "unpacked_files": 0,
+    "track_sequences": 0,
+    "recording_starts": 0
+  },
+  "Independent": {
+    "zip_files": {
+      "earlier": 24,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "unpacked_files": {
+      "earlier": 24,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "track_sequences": {
+      "earlier": 13198,
+      "fresh": 20577,
+      "overlap": 0
+    },
+    "recording_starts": {
+      "earlier": 31,
+      "fresh": 389,
+      "overlap": 0
+    },
+    "observed_unrotated": {
+      "earlier": 3658,
+      "fresh": 4238,
+      "overlap": 0
+    }
+  },
+  "October": {
+    "zip_files": {
+      "earlier": 28,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "unpacked_files": {
+      "earlier": 28,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "track_sequences": {
+      "earlier": 14212,
+      "fresh": 20577,
+      "overlap": 0
+    },
+    "recording_starts": {
+      "earlier": 54,
+      "fresh": 389,
+      "overlap": 0
+    },
+    "observed_unrotated": {
+      "earlier": 2327,
+      "fresh": 4238,
+      "overlap": 0
+    }
+  },
+  "Winter": {
+    "zip_files": {
+      "earlier": 64,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "unpacked_files": {
+      "earlier": 64,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "track_sequences": {
+      "earlier": 20305,
+      "fresh": 20577,
+      "overlap": 0
+    },
+    "recording_starts": {
+      "earlier": 171,
+      "fresh": 389,
+      "overlap": 0
+    },
+    "observed_unrotated": {
+      "earlier": 2287,
+      "fresh": 4238,
+      "overlap": 0
+    }
+  },
+  "Temporal": {
+    "zip_files": {
+      "earlier": 46,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "unpacked_files": {
+      "earlier": 46,
+      "fresh": 42,
+      "overlap": 0
+    },
+    "track_sequences": {
+      "earlier": 23794,
+      "fresh": 20577,
+      "overlap": 0
+    },
+    "recording_starts": {
+      "earlier": 178,
+      "fresh": 389,
+      "overlap": 0
+    },
+    "observed_unrotated": {
+      "earlier": 4736,
+      "fresh": 4238,
+      "overlap": 0
+    }
+  }
+}

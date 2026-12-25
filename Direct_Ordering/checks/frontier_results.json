@@ -1,0 +1,68 @@
+{
+  "seed": 54214,
+  "hardware": "NVIDIA B200",
+  "hashes": {
+    "frontier_check.py": "33aba80ccc616cdd3122b894e8df2dd1abb6d85d9e1e90ad02a2a98076e1cfad",
+    "check.py": "0d3d440f72c4b44b1af39ec6f88cbb02a5e83eb6f3a5cc8110fe2006dd9df788",
+    "frontier.py": "ea827949f4fa21afdec0cc7a6023c63484997a4e77cf7cf5ef6ceff6e75f8173",
+    "search.py": "c223c43681f9817c42b8c44aba5c523ccaafcc92dbedbd349e8043d320d95cc2"
+  },
+  "cases": [
+    {
+      "kind": "dyadic",
+      "scenarios": 64,
+      "steps": 8,
+      "batch": 4,
+      "tail": false,
+      "shared_menu_size": 2899
+    },
+    {
+      "kind": "identical",
+      "scenarios": 64,
+      "steps": 3,
+      "batch": 1,
+      "tail": false,
+      "shared_menu_size": 1089
+    },
+    {
+      "kind": "continuous",
+      "scenarios": 512,
+      "steps": 2,
+      "batch": 1,
+      "tail": false,
+      "shared_menu_size": 727
+    },
+    {
+      "kind": "dyadic",
+      "scenarios": 64,
+      "steps": 8,
+      "batch": 4,
+      "tail": true,
+      "shared_menu_size": 1699
+    },
+    {
+      "kind": "identical",
+      "scenarios": 64,
+      "steps": 3,
+      "batch": 1,
+      "tail": true,
+      "shared_menu_size": 639
+    },
+    {
+      "kind": "continuous",
+      "scenarios": 512,
+      "steps": 2,
+      "batch": 1,
+      "tail": true,
+      "shared_menu_size": 427
+    }
+  ],
+  "oracle_rows": 42512,
+  "outputs_compared": 228,
+  "discrepancies": 0,
+  "guard_violations": 0,
+  "common_tradeoff_violations": 0,
+  "strict_event_drops_off_to_jump": 9,
+  "strict_event_drops_off_to_guard": 9,
+  "passed": true
+}

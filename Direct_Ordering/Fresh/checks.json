@@ -1,0 +1,19 @@
+{
+  "fits": [
+    "eth",
+    "hotel",
+    "univ",
+    "zara1",
+    "zara2"
+  ],
+  "track_points": 2199151,
+  "matching_member_frame_M": 2199053,
+  "matching_elapsed_T": 26484,
+  "eligible": 4518,
+  "groups": 21,
+  "n_forecasts": 22590,
+  "max_observation_conversion_abs_m": 1.7763568394002505e-15,
+  "max_history_transform_abs_m": 1.2850831510036187e-14,
+  "max_target_transform_abs_m": 4.7052523299839777e-07,
+  "unchanged_predictions": true
+}

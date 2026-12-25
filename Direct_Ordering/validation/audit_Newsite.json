@@ -1,0 +1,51 @@
+{
+  "panel": "Newsite",
+  "status": "pass",
+  "folds": 5,
+  "units_per_fold": 39,
+  "windows_per_fold": 13437,
+  "methods": 102,
+  "permutations": 6852870,
+  "baseline_permutations": 134370,
+  "primary_rows": 19890,
+  "tolerance": 1e-10,
+  "max_absolute_error": {
+    "pct10": 0.0,
+    "C": 2.7755575615628914e-16,
+    "F": 3.3306690738754696e-16,
+    "A": 2.7755575615628914e-16
+  },
+  "sha256": {
+    "eth": {
+      "ref": "31a5831baec78603c5af4b700306fe2c469eae92d823486e1f18456df8eeb7c1",
+      "orders": "8f1a91b4cc80f4ec7edaefd7565cafa883e8b04ad545511e4569a386b014cc70",
+      "bank": "4ffc0949374a431f62581b21b49df2f937bb93d028ed931baaa97143b4d1f0d3",
+      "table": "c94395afac792527a26f61b483f22837a376e2e93de706796dcf03b2ec6da025"
+    },
+    "hotel": {
+      "ref": "03d5eb750901414eb7ff259a24778a685f2607ec5d062082e4848fd5a0e4059b",
+      "orders": "3e2068f1821487cf609847f535486a281f41e0f04c38369cfe2e8349c4145768",
+      "bank": "6a2d6a338fb8adc071615fc954d6d87e652333f90ac476cb557b98fa17c78a51",
+      "table": "f37f3332c36d92bc692c6cb1531d6425b710b2125d9a37a573cf4cc1d6125aa9"
+    },
+    "univ": {
+      "ref": "e15771c00281acc3799d9c544f30bbbe929e014d047ca68b29eecd51a5d2dd13",
+      "orders": "d0fbbd35ba7f2f42d069ffbf4aeb978b4f7c80f573ae7fe85c41a666d0b90d5a",
+      "bank": "d6f491ba74af47862136fb6774a1abf4df4c0c65cbb48cab1696c5f1d306a1c4",
+      "table": "c50027706c256a9c7726dc09bce9936e81bb59900fe01bb7236f1b9337ba4688"
+    },
+    "zara1": {
+      "ref": "c2f078b2610c79c91db0f1e4cd87d65b6f17557d9baa3cd33ee2c76e7344feff",
+      "orders": "502ed7db01c940c3dae9a9c6caac405e1973643d907f86a5dc2a6db33623c8aa",
+      "bank": "6d5268403f3e0ab0aeaba4c4ec6aeb14ea652ba8b60fcb01453057946ef0c68a",
+      "table": "d07266b1f86e0bce11d67b00c8e75fb000ba5f88f60ec9f14c8540c8e4e4d6c1"
+    },
+    "zara2": {
+      "ref": "6635e9a77e3fd46dbf4cd2c3fedf4d44b73a401d0802c6346808208d1d2d3a69",
+      "orders": "f3c31a5640b559044c64a33a9ac7f3c69fb0cc699d776ff78fc5b945a2c78eeb",
+      "bank": "3e6efee913c11366f8ae4401bdd2c1ca732c45494efdc1181c3dfa2e3e1fe9dd",
+      "table": "c77804ba9781147ae42fb01b168eb9ba6610654e63e5e69c8e7769f21597683c"
+    }
+  },
+  "code_sha256": "53fa29669b152875cbfa51a7b87f63536b59ab14ef2080af0ca04bdd4a7e2843"
+}

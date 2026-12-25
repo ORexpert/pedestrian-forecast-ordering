@@ -1,0 +1,297 @@
+{
+  "n": 13437,
+  "distinct": 13437,
+  "sum_prior_intersections": 0,
+  "prior_banks": {
+    "bank_DD_SDD_sdd": {
+      "rows": 1357,
+      "distinct": 1204,
+      "intersection": 0
+    },
+    "bank_DD_blind17_eth": {
+      "rows": 2313,
+      "distinct": 2245,
+      "intersection": 0
+    },
+    "bank_DD_blind17_hotel": {
+      "rows": 938,
+      "distinct": 743,
+      "intersection": 0
+    },
+    "bank_DD_blind17_univ": {
+      "rows": 24334,
+      "distinct": 22276,
+      "intersection": 0
+    },
+    "bank_DD_blind17_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_DD_blind17_zara2": {
+      "rows": 5833,
+      "distinct": 4181,
+      "intersection": 0
+    },
+    "bank_DD_blind31_eth": {
+      "rows": 2313,
+      "distinct": 2245,
+      "intersection": 0
+    },
+    "bank_DD_blind31_hotel": {
+      "rows": 938,
+      "distinct": 743,
+      "intersection": 0
+    },
+    "bank_DD_blind31_univ": {
+      "rows": 24334,
+      "distinct": 22276,
+      "intersection": 0
+    },
+    "bank_DD_blind31_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_DD_blind31_zara2": {
+      "rows": 5833,
+      "distinct": 4181,
+      "intersection": 0
+    },
+    "bank_DD_blind43_eth": {
+      "rows": 2313,
+      "distinct": 2245,
+      "intersection": 0
+    },
+    "bank_DD_blind43_hotel": {
+      "rows": 938,
+      "distinct": 743,
+      "intersection": 0
+    },
+    "bank_DD_blind43_univ": {
+      "rows": 24334,
+      "distinct": 22276,
+      "intersection": 0
+    },
+    "bank_DD_blind43_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_DD_blind43_zara2": {
+      "rows": 5833,
+      "distinct": 4181,
+      "intersection": 0
+    },
+    "bank_DUT_eth": {
+      "rows": 1019,
+      "distinct": 1019,
+      "intersection": 0
+    },
+    "bank_DUT_hotel": {
+      "rows": 1019,
+      "distinct": 1019,
+      "intersection": 0
+    },
+    "bank_DUT_univ": {
+      "rows": 1019,
+      "distinct": 1019,
+      "intersection": 0
+    },
+    "bank_DUT_zara1": {
+      "rows": 1019,
+      "distinct": 1019,
+      "intersection": 0
+    },
+    "bank_DUT_zara2": {
+      "rows": 1019,
+      "distinct": 1019,
+      "intersection": 0
+    },
+    "bank_JR_eth_jrdb": {
+      "rows": 25813,
+      "distinct": 25557,
+      "intersection": 0
+    },
+    "bank_JR_hotel_jrdb": {
+      "rows": 25813,
+      "distinct": 25557,
+      "intersection": 0
+    },
+    "bank_JR_univ_jrdb": {
+      "rows": 25813,
+      "distinct": 25557,
+      "intersection": 0
+    },
+    "bank_JR_zara1_jrdb": {
+      "rows": 25813,
+      "distinct": 25557,
+      "intersection": 0
+    },
+    "bank_JR_zara2_jrdb": {
+      "rows": 25813,
+      "distinct": 25557,
+      "intersection": 0
+    },
+    "bank_MF_17_eth": {
+      "rows": 181,
+      "distinct": 160,
+      "intersection": 0
+    },
+    "bank_MF_17_hotel": {
+      "rows": 1053,
+      "distinct": 798,
+      "intersection": 0
+    },
+    "bank_MF_17_sdd": {
+      "rows": 1357,
+      "distinct": 1204,
+      "intersection": 0
+    },
+    "bank_MF_17_univ": {
+      "rows": 24334,
+      "distinct": 22857,
+      "intersection": 0
+    },
+    "bank_MF_17_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_MF_17_zara2": {
+      "rows": 5833,
+      "distinct": 4183,
+      "intersection": 0
+    },
+    "bank_MF_43_eth": {
+      "rows": 181,
+      "distinct": 160,
+      "intersection": 0
+    },
+    "bank_MF_43_hotel": {
+      "rows": 1053,
+      "distinct": 798,
+      "intersection": 0
+    },
+    "bank_MF_43_sdd": {
+      "rows": 1357,
+      "distinct": 1204,
+      "intersection": 0
+    },
+    "bank_MF_43_univ": {
+      "rows": 24334,
+      "distinct": 22857,
+      "intersection": 0
+    },
+    "bank_MF_43_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_MF_43_zara2": {
+      "rows": 5833,
+      "distinct": 4183,
+      "intersection": 0
+    },
+    "bank_MoFlow_eth": {
+      "rows": 181,
+      "distinct": 160,
+      "intersection": 0
+    },
+    "bank_MoFlow_hotel": {
+      "rows": 1053,
+      "distinct": 798,
+      "intersection": 0
+    },
+    "bank_MoFlow_sdd": {
+      "rows": 1357,
+      "distinct": 1204,
+      "intersection": 0
+    },
+    "bank_MoFlow_univ": {
+      "rows": 24334,
+      "distinct": 22857,
+      "intersection": 0
+    },
+    "bank_MoFlow_zara1": {
+      "rows": 2253,
+      "distinct": 2234,
+      "intersection": 0
+    },
+    "bank_MoFlow_zara2": {
+      "rows": 5833,
+      "distinct": 4183,
+      "intersection": 0
+    },
+    "bank_PCCSNet_eth": {
+      "rows": 2614,
+      "distinct": 2534,
+      "intersection": 0
+    },
+    "bank_PCCSNet_hotel": {
+      "rows": 1075,
+      "distinct": 847,
+      "intersection": 0
+    },
+    "bank_PCCSNet_sdd": {
+      "rows": 2829,
+      "distinct": 2548,
+      "intersection": 0
+    },
+    "bank_PCCSNet_univ": {
+      "rows": 24334,
+      "distinct": 23059,
+      "intersection": 0
+    },
+    "bank_PCCSNet_zara1": {
+      "rows": 2356,
+      "distinct": 2333,
+      "intersection": 0
+    },
+    "bank_PCCSNet_zara2": {
+      "rows": 5910,
+      "distinct": 4202,
+      "intersection": 0
+    },
+    "bank_VRU_primary": {
+      "rows": 1385,
+      "distinct": 277,
+      "intersection": 0
+    },
+    "bank_VRU_secondary": {
+      "rows": 190,
+      "distinct": 38,
+      "intersection": 0
+    },
+    "Independent": {
+      "rows": 3806,
+      "distinct": 3647,
+      "intersection": 0
+    },
+    "October": {
+      "rows": 2390,
+      "distinct": 2320,
+      "intersection": 0
+    },
+    "Winter": {
+      "rows": 2379,
+      "distinct": 2265,
+      "intersection": 0
+    },
+    "Temporal": {
+      "rows": 4995,
+      "distinct": 4710,
+      "intersection": 0
+    },
+    "Site": {
+      "rows": 1426,
+      "distinct": 1426,
+      "intersection": 0
+    },
+    "Fresh": {
+      "rows": 4518,
+      "distinct": 4208,
+      "intersection": 0
+    }
+  }
+}

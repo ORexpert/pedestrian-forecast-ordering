@@ -1,0 +1,30 @@
+{
+  "local_sdd/DD-MDN.npz": {
+    "distances": "c42e5154a0f9fb94e66a88ef14fd9e4e763fb562274feb9ee19e897a542b591e",
+    "video": "48530f314f437a15b3ff5273bf8e33b0ef7948d3598f35fea2b3ba6352bff6e8",
+    "scale": "60c381bc70d1ab42e394d7d034084264150b3f2f5f1dcea8b1ef0aea63f04cf1"
+  },
+  "local_sdd/MoFlow.npz": {
+    "distances": "ab0ff282a990b5d0f326db2e66def58c058cc3433334851babed2b60a8471590",
+    "video": "48530f314f437a15b3ff5273bf8e33b0ef7948d3598f35fea2b3ba6352bff6e8",
+    "scale": "60c381bc70d1ab42e394d7d034084264150b3f2f5f1dcea8b1ef0aea63f04cf1"
+  },
+  "local_sdd/ddmdn/capture_rows.npz": {
+    "source": "c0470ef127d4b29ceff87b3e3b705660a7af2d49c4f48fc4511bdabc406ef7f6",
+    "probs": "5759825ed95178fd8c7eb07576822395e978a84a8948257d43f6a8c1006be348",
+    "paths": "6964aa5686268eb75ed017407b20ba843ffab2aaec9eed1c80f25b4dfb10ba18",
+    "truth": "b18eda06c0d8228fe85ecb664b6e70561424db355d009fc9dccdec22e72e14b9",
+    "rotation": "09431bf470d3fcb1e68041c33189c49c9ba8859eca4780832213d53cda86e3e9",
+    "native_px": "a73c99d837cb87903597df2b2d83247aa1c536322a6783b87eef3c94e3b67ebb"
+  },
+  "local_sdd/ddmdn/new.npz": {
+    "distances": "36a90661a0d54c4564e99f12f7bf86cc9fdf27158c8cab8e51fa37bfe7648a6d",
+    "paths_m": "6821920664e571a1a88d1f21f5f16e90233a7878d13273884adc3b79302e9941",
+    "paths_px": "26e50603ed85622a56b1d7e92cebc6fb424330058df94e34d6eace7970d1d507",
+    "probs": "6a391be0c170bca445c163b758a00591536982f20ef29c62ec2d587412ecd525"
+  },
+  "access/3_selection/recheck.npz": {
+    "video": "c66088e4a30d09a13d0d89538f33d2f5750201643362e93a70dd0eb8179aedae",
+    "ix": "c7c96262dc85a7f646f80562876a511e58d8cb0aa6b64dff067386e936e62349"
+  }
+}

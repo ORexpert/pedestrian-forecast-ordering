@@ -1,0 +1,51 @@
+{
+  "panel": "Fresh",
+  "status": "pass",
+  "folds": 5,
+  "units_per_fold": 21,
+  "windows_per_fold": 4518,
+  "methods": 102,
+  "permutations": 2304180,
+  "baseline_permutations": 45180,
+  "primary_rows": 10710,
+  "tolerance": 1e-10,
+  "max_absolute_error": {
+    "pct10": 0.0,
+    "C": 4.440892098500626e-16,
+    "F": 8.881784197001252e-16,
+    "A": 5.551115123125783e-16
+  },
+  "sha256": {
+    "eth": {
+      "ref": "7bc564a171b5b9c9c3ccd4dc92caad938fd0c2f9d8dc845d037119f93a3e1737",
+      "orders": "97d337aa53df8b90e5764b10994920a7e78dde89cd7ceef5775298f40d41ddf6",
+      "bank": "d053a51bd5d698634a0bf83ce260c9a09db8417442cda15438fe3e572b226c98",
+      "table": "49c23f83520740b64b571fd053a9292aea884f12c31dc22baf81c55cb93a2152"
+    },
+    "hotel": {
+      "ref": "af040006772c12cbfabd48359e2ba62e687b8142b82c2b679403fcac51c9c1b1",
+      "orders": "0cfafcca83ccf76bf30bc78ebc7bcd6824c2893235490eac1ec8ea40637e9245",
+      "bank": "2e997c2c93dc7f7795fafef58f19ec7a016a2ce7b9076260fc24de397d13ee63",
+      "table": "501418c77b0f558f82965c40093a58ed3ad3a6417c41ebcb3d705e81505d8920"
+    },
+    "univ": {
+      "ref": "6616298f09795f49a40b0b9629d3be5f86824fbad08e868b8f27babb5c59999f",
+      "orders": "1d7da65c3c8f172776b45edaaf0f9ee4d1c634bc885ecf8845d8e3febe0a126f",
+      "bank": "8aa0f89a81c60aac24420dd1b4098b1ebbf4ee83c4b7cc3fb7421703dfedd4ab",
+      "table": "5fa25f68bf67377ea2298321433c464ab43c8fc1fc8464991bb54d555e765fad"
+    },
+    "zara1": {
+      "ref": "570f04de74b41a9fe7b167b9e0e2634f962a307e550c0884d67b0bc4dcd891ee",
+      "orders": "d44de5028be7e4dcaee61eeb51246aa156782338813338d42e030c75d42c41bb",
+      "bank": "2a3ba20e5965e2d3784d7efe48e6eba612f5bc4ecd4fba3d94a9939d46cdfc7b",
+      "table": "6f7c6cf2c24405245730595373ba32f333dbce7f584ff2c2d6cb97c8c0e08a69"
+    },
+    "zara2": {
+      "ref": "1922ad3590523d713f160b1731c7f4653a819e4424debc536876ec66d7929126",
+      "orders": "dc3a1a00e921a7ff4b208b9f09434577e295a3f0190c8a1213097dd2d2dfe804",
+      "bank": "ff804b0e507adac0764a362aca249478ecacfbb6e91a4a00bcae43667d3b8721",
+      "table": "fb9091ff72271c593f61f3397750f8d844b707d9aac077a0d1d619f1a0634540"
+    }
+  },
+  "code_sha256": "53fa29669b152875cbfa51a7b87f63536b59ab14ef2080af0ca04bdd4a7e2843"
+}
